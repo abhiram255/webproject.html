@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Dashboard - Velocity Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Navbar (same as landing page) -->
+<div class="navbar">
+  <div class="logo">Velocity Bank</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#">Personal</a>
+    <a href="#">Loans</a>
+    <a href="#">Cards</a>
+    <a href="#">Support</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Customer</h2>
+    <a href="#balance">Check Balance</a>
+    <a href="#deposit">Deposit</a>
+    <a href="#withdraw">Withdraw</a>
+    <a href="#transfer">Transfer</a>
+    <a href="index.html">Logout</a>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+
+    <div id="balance" class="card section">
+      <h3>Check Balance</h3>
+      <input type="text" placeholder="Account Number">
+      <button>Check</button>
+    </div>
+
+    <div id="deposit" class="card section">
+      <h3>Deposit Money</h3>
+      <input type="text" placeholder="Amount">
+      <button>Deposit</button>
+    </div>
+
+    <div id="withdraw" class="card section">
+      <h3>Withdraw Money</h3>
+      <input type="text" placeholder="Amount">
+      <button>Withdraw</button>
+    </div>
+
+    <div id="transfer" class="card section">
+      <h3>Transfer Money</h3>
+      <input type="text" placeholder="To Account">
+      <input type="text" placeholder="Amount">
+      <button>Transfer</button>
+    </div>
+
+    <div class="hint">
+      <p>Please select an option from the left menu.</p>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

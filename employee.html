@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Dashboard - Velocity Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Navbar (same as landing page) -->
+<div class="navbar">
+  <div class="logo">Velocity Bank</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#">Business</a>
+    <a href="#">Loans</a>
+    <a href="#">Cards</a>
+    <a href="#">Support</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Employee</h2>
+    <a href="#create">Create Account</a>
+    <a href="#view">View Customer</a>
+    <a href="#close">Close Account</a>
+    <a href="#loan">Approve Loan</a>
+    <a href="index.html">Logout</a>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+
+    <div id="create" class="card section">
+      <h3>Create New Account</h3>
+      <input type="text" placeholder="Customer Name">
+      <input type="text" placeholder="Initial Deposit">
+      <button>Create</button>
+    </div>
+
+    <div id="view" class="card section">
+      <h3>View Customer Details</h3>
+      <input type="text" placeholder="Account Number">
+      <button>View</button>
+    </div>
+
+    <div id="close" class="card section">
+      <h3>Close Account</h3>
+      <input type="text" placeholder="Account Number">
+      <button>Close</button>
+    </div>
+
+    <div id="loan" class="card section">
+      <h3>Approve Loan</h3>
+      <input type="text" placeholder="Customer ID">
+      <button>Approve</button>
+    </div>
+
+    <div class="hint">
+      <p>Please select an option from the left menu.</p>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
